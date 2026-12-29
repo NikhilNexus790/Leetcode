@@ -22,6 +22,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/NikhilNexus790/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/NikhilNexus790/Leetcode/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0135-candy](https://github.com/NikhilNexus790/Leetcode/tree/master/0135-candy) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/NikhilNexus790/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0198-house-robber](https://github.com/NikhilNexus790/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/NikhilNexus790/Leetcode/tree/master/0213-house-robber-ii) |
 | [0239-sliding-window-maximum](https://github.com/NikhilNexus790/Leetcode/tree/master/0239-sliding-window-maximum) |
@@ -254,4 +255,5 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/NikhilNexus790/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/NikhilNexus790/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
