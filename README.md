@@ -14,6 +14,7 @@
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/NikhilNexus790/Leetcode/tree/master/0027-remove-element) |
+| [0033-search-in-rotated-sorted-array](https://github.com/NikhilNexus790/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0063-unique-paths-ii](https://github.com/NikhilNexus790/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/NikhilNexus790/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0120-triangle](https://github.com/NikhilNexus790/Leetcode/tree/master/0120-triangle) |
@@ -249,4 +250,8 @@
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/NikhilNexus790/Leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+## Binary Search
+|  |
+| ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/NikhilNexus790/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 <!---LeetCode Topics End-->
