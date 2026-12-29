@@ -103,6 +103,7 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/NikhilNexus790/Leetcode/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/NikhilNexus790/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/NikhilNexus790/Leetcode/tree/master/0070-climbing-stairs) |
 | [1248-count-number-of-nice-subarrays](https://github.com/NikhilNexus790/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/NikhilNexus790/Leetcode/tree/master/3524-find-x-value-of-array-i) |
@@ -256,6 +257,11 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/NikhilNexus790/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/NikhilNexus790/Leetcode/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NikhilNexus790/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/NikhilNexus790/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/NikhilNexus790/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
